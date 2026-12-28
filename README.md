@@ -29,7 +29,7 @@ An end-to-end, leakage-safe machine-learning pipeline and Streamlit web applicat
 
 ### 1. Clone and install dependencies
 ```bash
-git clone <[YOUR_GITHUB_REPO_URL](https://github.com/ahmedmans04/explainable-ai-credit-risk)>
+git clone <(https://github.com/ahmedmans04/explainable-ai-credit-risk)>
 cd <YOUR_REPO_FOLDER>
 pip install -r requirements.txt
 ```
