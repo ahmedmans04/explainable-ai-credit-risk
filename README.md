@@ -1,4 +1,3 @@
-# explainable-ai-credit-risk
 # Explainable and Responsible Credit-Risk Decision Support System
 
 An end-to-end, leakage-safe machine-learning pipeline and Streamlit web application for credit-risk decision support on the **UCI Statlog German Credit** dataset (`credit-g`, OpenML v1).
@@ -30,7 +29,7 @@ An end-to-end, leakage-safe machine-learning pipeline and Streamlit web applicat
 
 ### 1. Clone and install dependencies
 ```bash
-git clone <>
+git clone <YOUR_GITHUB_REPO_URL>
 cd <YOUR_REPO_FOLDER>
 pip install -r requirements.txt
 ```
